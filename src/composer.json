@@ -1,0 +1,26 @@
+{
+    "name": "nikhiljangid/mypackage",
+    "description": "A simple Laravel package example",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nikhil Jangid",
+            "email": "nikhiljangid@yopmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "NikhilJangid\\MyPackage\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NikhilJangid\\MyPackage\\MyPackageServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
